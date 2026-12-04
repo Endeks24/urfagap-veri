@@ -1,0 +1,92 @@
+{
+  "olusturuldu": "2026-12-04T22:19:14",
+  "borsa_ikincil": {
+    "kaynak": "tarimfiyatlari.com.tr (borsa bülteninden derlenmiş, ikincil)",
+    "kaynak_url": "https://www.tarimfiyatlari.com.tr/borsa/sanliurfa",
+    "satirlar": [
+      {
+        "urun": "Buğday",
+        "en_dusuk": 16.0,
+        "ortalama": 18.35,
+        "en_yuksek": 20.0,
+        "tarih": "2026-11-13",
+        "gun_once": 21
+      },
+      {
+        "urun": "Kırmızı Kabuklu Mercimek",
+        "en_dusuk": 36.9,
+        "ortalama": 42.67,
+        "en_yuksek": 46.2,
+        "tarih": "2026-11-13",
+        "gun_once": 21
+      },
+      {
+        "urun": "Kütlü Pamuk",
+        "en_dusuk": 31.5,
+        "ortalama": 40.81,
+        "en_yuksek": 45.2,
+        "tarih": "2026-11-13",
+        "gun_once": 21
+      },
+      {
+        "urun": "Preseli Pamuk St.1 Beyaz",
+        "en_dusuk": 88.0,
+        "ortalama": 90.93,
+        "en_yuksek": 93.5,
+        "tarih": "2026-11-13",
+        "gun_once": 21
+      },
+      {
+        "urun": "Mısır",
+        "en_dusuk": 12.48,
+        "ortalama": 14.28,
+        "en_yuksek": 15.45,
+        "tarih": "2026-11-13",
+        "gun_once": 21
+      },
+      {
+        "urun": "Nohut",
+        "en_dusuk": 35.0,
+        "ortalama": 36.5,
+        "en_yuksek": 38.0,
+        "tarih": "2026-11-13",
+        "gun_once": 21
+      },
+      {
+        "urun": "Yaglık Çigit",
+        "en_dusuk": 18.5,
+        "ortalama": 19.65,
+        "en_yuksek": 20.86,
+        "tarih": "2026-11-13",
+        "gun_once": 21
+      },
+      {
+        "urun": "Tohumluk Çiğit",
+        "en_dusuk": 17.0,
+        "ortalama": 17.0,
+        "en_yuksek": 17.0,
+        "tarih": "2026-11-13",
+        "gun_once": 21
+      },
+      {
+        "urun": "Sakatat",
+        "en_dusuk": 75.0,
+        "ortalama": 75.0,
+        "en_yuksek": 75.0,
+        "tarih": "2026-11-13",
+        "gun_once": 21
+      },
+      {
+        "urun": "Ham Pamuk Yağı",
+        "en_dusuk": 64.0,
+        "ortalama": 64.0,
+        "en_yuksek": 64.0,
+        "tarih": "2026-11-13",
+        "gun_once": 21
+      }
+    ]
+  },
+  "hatalar": {
+    "borsa": "ŞUTB: beklenenden az satır ayrıştırıldı (0); sayfa yapısı değişmiş olabilir"
+  }
+}
