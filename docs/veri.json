@@ -1,5 +1,5 @@
 {
-  "olusturuldu": "2026-12-18T19:28:38",
+  "olusturuldu": "2026-12-21T22:22:07",
   "borsa_ikincil": {
     "kaynak": "tarimfiyatlari.com.tr (borsa bülteninden derlenmiş, ikincil)",
     "kaynak_url": "https://www.tarimfiyatlari.com.tr/borsa/sanliurfa",
@@ -10,7 +10,7 @@
         "ortalama": 18.35,
         "en_yuksek": 20.0,
         "tarih": "2026-11-13",
-        "gun_once": 35
+        "gun_once": 38
       },
       {
         "urun": "Kırmızı Kabuklu Mercimek",
@@ -18,7 +18,7 @@
         "ortalama": 42.67,
         "en_yuksek": 46.2,
         "tarih": "2026-11-13",
-        "gun_once": 35
+        "gun_once": 38
       },
       {
         "urun": "Kütlü Pamuk",
@@ -26,7 +26,7 @@
         "ortalama": 40.81,
         "en_yuksek": 45.2,
         "tarih": "2026-11-13",
-        "gun_once": 35
+        "gun_once": 38
       },
       {
         "urun": "Preseli Pamuk St.1 Beyaz",
@@ -34,7 +34,7 @@
         "ortalama": 90.93,
         "en_yuksek": 93.5,
         "tarih": "2026-11-13",
-        "gun_once": 35
+        "gun_once": 38
       },
       {
         "urun": "Mısır",
@@ -42,7 +42,7 @@
         "ortalama": 14.28,
         "en_yuksek": 15.45,
         "tarih": "2026-11-13",
-        "gun_once": 35
+        "gun_once": 38
       },
       {
         "urun": "Nohut",
@@ -50,7 +50,7 @@
         "ortalama": 36.5,
         "en_yuksek": 38.0,
         "tarih": "2026-11-13",
-        "gun_once": 35
+        "gun_once": 38
       },
       {
         "urun": "Yaglık Çigit",
@@ -58,7 +58,7 @@
         "ortalama": 19.65,
         "en_yuksek": 20.86,
         "tarih": "2026-11-13",
-        "gun_once": 35
+        "gun_once": 38
       },
       {
         "urun": "Tohumluk Çiğit",
@@ -66,7 +66,7 @@
         "ortalama": 17.0,
         "en_yuksek": 17.0,
         "tarih": "2026-11-13",
-        "gun_once": 35
+        "gun_once": 38
       },
       {
         "urun": "Sakatat",
@@ -74,7 +74,7 @@
         "ortalama": 75.0,
         "en_yuksek": 75.0,
         "tarih": "2026-11-13",
-        "gun_once": 35
+        "gun_once": 38
       },
       {
         "urun": "Ham Pamuk Yağı",
@@ -82,11 +82,11 @@
         "ortalama": 64.0,
         "en_yuksek": 64.0,
         "tarih": "2026-11-13",
-        "gun_once": 35
+        "gun_once": 38
       }
     ]
   },
   "hatalar": {
-    "borsa": "HTTPSConnectionPool(host='www.sutb.org.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sutb.org.tr', port=443) at 0x7f79f49fdb50>, 'Connectio"
+    "borsa": "ŞUTB: beklenenden az satır ayrıştırıldı (0); sayfa yapısı değişmiş olabilir"
   }
 }
