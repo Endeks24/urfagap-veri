@@ -1,100 +1,84 @@
 {
-  "olusturuldu": "2026-12-29T00:03:43",
+  "olusturuldu": "2026-12-29T21:44:02",
   "borsa_ikincil": {
     "kaynak": "tarimfiyatlari.com.tr (borsa bülteninden derlenmiş, ikincil)",
     "kaynak_url": "https://www.tarimfiyatlari.com.tr/borsa/sanliurfa",
     "satirlar": [
       {
         "urun": "Arpa",
-        "en_dusuk": 14.0,
-        "ortalama": 14.0,
-        "en_yuksek": 14.0,
-        "tarih": "2026-12-28",
-        "gun_once": 1
+        "en_dusuk": 9.0,
+        "ortalama": 9.0,
+        "en_yuksek": 9.0,
+        "tarih": "2026-12-29",
+        "gun_once": 0
       },
       {
         "urun": "Buğday",
         "en_dusuk": 17.0,
-        "ortalama": 18.86,
-        "en_yuksek": 21.0,
-        "tarih": "2026-12-28",
-        "gun_once": 1
+        "ortalama": 19.34,
+        "en_yuksek": 22.0,
+        "tarih": "2026-12-29",
+        "gun_once": 0
       },
       {
-        "urun": "Kırmızı Kabuklu Mercimek",
-        "en_dusuk": 43.0,
-        "ortalama": 43.0,
-        "en_yuksek": 43.0,
-        "tarih": "2026-12-28",
-        "gun_once": 1
+        "urun": "artış 5 adet Kırmızı Kabuklu Mercimek",
+        "en_dusuk": 38.0,
+        "ortalama": 43.95,
+        "en_yuksek": 49.9,
+        "tarih": "2026-12-29",
+        "gun_once": 0
       },
       {
-        "urun": "Kabuklu Kırmızı Mercimek",
-        "en_dusuk": 32.5,
-        "ortalama": 32.5,
-        "en_yuksek": 32.5,
-        "tarih": "2026-12-28",
-        "gun_once": 1
+        "urun": "azalış 49 adet Kütlü Pamuk",
+        "en_dusuk": 30.0,
+        "ortalama": 41.5,
+        "en_yuksek": 45.75,
+        "tarih": "2026-12-29",
+        "gun_once": 0
       },
       {
-        "urun": "Kütlü Pamuk",
-        "en_dusuk": 37.0,
-        "ortalama": 44.17,
-        "en_yuksek": 47.9,
-        "tarih": "2026-12-28",
-        "gun_once": 1
+        "urun": "İthal Preseli Pamuk",
+        "en_dusuk": 89.93,
+        "ortalama": 92.61,
+        "en_yuksek": 95.71,
+        "tarih": "2026-12-29",
+        "gun_once": 0
       },
       {
         "urun": "Preseli Pamuk St.1 Beyaz",
-        "en_dusuk": 78.0,
-        "ortalama": 90.03,
-        "en_yuksek": 95.25,
-        "tarih": "2026-12-28",
-        "gun_once": 1
-      },
-      {
-        "urun": "Makarnalık Buğday",
-        "en_dusuk": 18.39,
-        "ortalama": 18.39,
-        "en_yuksek": 18.39,
-        "tarih": "2026-12-28",
-        "gun_once": 1
+        "en_dusuk": 87.0,
+        "ortalama": 91.43,
+        "en_yuksek": 97.0,
+        "tarih": "2026-12-29",
+        "gun_once": 0
       },
       {
         "urun": "Mısır",
-        "en_dusuk": 9.61,
-        "ortalama": 12.26,
-        "en_yuksek": 16.2,
-        "tarih": "2026-12-28",
-        "gun_once": 1
+        "en_dusuk": 9.5,
+        "ortalama": 12.66,
+        "en_yuksek": 14.72,
+        "tarih": "2026-12-29",
+        "gun_once": 0
       },
       {
-        "urun": "Yaglık Çigit",
-        "en_dusuk": 17.1,
-        "ortalama": 19.3,
-        "en_yuksek": 21.5,
-        "tarih": "2026-12-28",
-        "gun_once": 1
+        "urun": "Nohut",
+        "en_dusuk": 36.0,
+        "ortalama": 36.0,
+        "en_yuksek": 36.0,
+        "tarih": "2026-12-29",
+        "gun_once": 0
       },
       {
-        "urun": "Süt",
-        "en_dusuk": 30.0,
-        "ortalama": 32.4,
-        "en_yuksek": 34.0,
-        "tarih": "2026-12-28",
-        "gun_once": 1
-      },
-      {
-        "urun": "Tohumluk Çiğit",
-        "en_dusuk": 26.0,
-        "ortalama": 26.0,
-        "en_yuksek": 26.0,
-        "tarih": "2026-12-28",
-        "gun_once": 1
+        "urun": "artış 200 kg Yaglık Çigit",
+        "en_dusuk": 16.5,
+        "ortalama": 19.05,
+        "en_yuksek": 20.25,
+        "tarih": "2026-12-29",
+        "gun_once": 0
       }
     ]
   },
   "hatalar": {
-    "borsa": "HTTPSConnectionPool(host='www.sutb.org.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sutb.org.tr', port=443) at 0x7fbccdffd940>, 'Connectio"
+    "borsa": "HTTPSConnectionPool(host='www.sutb.org.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sutb.org.tr', port=443) at 0x7feb03ff99d0>, 'Connectio"
   }
 }
