@@ -1,0 +1,84 @@
+{
+  "olusturuldu": "2026-12-31T21:11:41",
+  "borsa_ikincil": {
+    "kaynak": "tarimfiyatlari.com.tr (borsa bülteninden derlenmiş, ikincil)",
+    "kaynak_url": "https://www.tarimfiyatlari.com.tr/borsa/sanliurfa",
+    "satirlar": [
+      {
+        "urun": "Arpa",
+        "en_dusuk": 14.15,
+        "ortalama": 14.15,
+        "en_yuksek": 14.15,
+        "tarih": "2026-12-31",
+        "gun_once": 0
+      },
+      {
+        "urun": "Buğday",
+        "en_dusuk": 15.0,
+        "ortalama": 19.34,
+        "en_yuksek": 20.5,
+        "tarih": "2026-12-31",
+        "gun_once": 0
+      },
+      {
+        "urun": "Buğday Hasarlı",
+        "en_dusuk": 14.0,
+        "ortalama": 14.0,
+        "en_yuksek": 14.0,
+        "tarih": "2026-12-31",
+        "gun_once": 0
+      },
+      {
+        "urun": "Kırmızı Kabuklu Mercimek",
+        "en_dusuk": 30.0,
+        "ortalama": 43.32,
+        "en_yuksek": 48.0,
+        "tarih": "2026-12-31",
+        "gun_once": 0
+      },
+      {
+        "urun": "Kütlü Pamuk",
+        "en_dusuk": 40.7,
+        "ortalama": 44.55,
+        "en_yuksek": 49.6,
+        "tarih": "2026-12-31",
+        "gun_once": 0
+      },
+      {
+        "urun": "İthal Preseli Pamuk",
+        "en_dusuk": 89.9,
+        "ortalama": 96.11,
+        "en_yuksek": 108.0,
+        "tarih": "2026-12-31",
+        "gun_once": 0
+      },
+      {
+        "urun": "Preseli Pamuk St.1 Beyaz",
+        "en_dusuk": 87.0,
+        "ortalama": 93.23,
+        "en_yuksek": 96.5,
+        "tarih": "2026-12-31",
+        "gun_once": 0
+      },
+      {
+        "urun": "Mısır",
+        "en_dusuk": 7.3,
+        "ortalama": 12.42,
+        "en_yuksek": 16.03,
+        "tarih": "2026-12-31",
+        "gun_once": 0
+      },
+      {
+        "urun": "Yağlık Çiğit",
+        "en_dusuk": 17.0,
+        "ortalama": 19.21,
+        "en_yuksek": 21.0,
+        "tarih": "2026-12-31",
+        "gun_once": 0
+      }
+    ]
+  },
+  "hatalar": {
+    "borsa": "HTTPSConnectionPool(host='www.sutb.org.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sutb.org.tr', port=443) at 0x7f8b3d665730>, 'Connectio"
+  }
+}
